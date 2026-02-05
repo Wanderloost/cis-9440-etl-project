@@ -1,0 +1,46 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+*.xlk
+
+# Word temporary files
+~$*.docx
+~$*.doc
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (optional - remove if you want to track large data files)
+# *.csv
+# *.xlsx
+# *.shp
+# *.dbf
+
+# Logs
+*.log
